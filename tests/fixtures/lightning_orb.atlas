@@ -1,0 +1,72 @@
+defect_orbs.png
+size:110,523
+filter:Linear,Linear
+scale:0.15
+dark orb back black
+bounds:63,387,45,47
+dark orb dark swirls
+bounds:58,267,50,50
+dark orb dots black
+bounds:66,31,35,31
+dark orb dots white
+bounds:2,17,34,39
+dark orb fancy shade
+bounds:62,319,45,39
+offsets:2,0,47,42
+dark orb light edge
+bounds:2,235,50,50
+dark orb light swirl
+bounds:54,215,50,50
+dark orb rim
+bounds:2,341,58,58
+dark orb rim lights
+bounds:2,287,54,52
+offsets:0,0,54,53
+dark orb shine
+bounds:66,8,15,21
+frost orb shard1
+bounds:53,64,47,48
+rotate:90
+frost orb shard2
+bounds:2,98,40,49
+rotate:90
+frost orb shard3
+bounds:2,140,41,50
+offsets:12,0,53,50
+rotate:90
+inner_core
+bounds:2,58,40,38
+offsets:3,2,45,42
+lightning orb core
+bounds:64,436,42,42
+lightning orb lightning grid
+bounds:2,462,59,60
+rotate:90
+lightning orb shine
+bounds:40,5,10,21
+rotate:90
+ligntning orb backing
+bounds:2,183,50,50
+plasma orb edge
+bounds:2,401,59,59
+plasma orb endarkening
+bounds:64,480,41,44
+offsets:0,0,42,44
+rotate:90
+plasma orb fill
+bounds:54,163,50,50
+plasma orb line 1
+bounds:62,360,25,46
+rotate:90
+plasma orb line 2
+bounds:38,17,26,39
+offsets:0,1,26,40
+plasma orb line 3
+bounds:21,3,12,17
+offsets:0,0,12,18
+rotate:90
+plasma orb lines
+bounds:54,113,48,49
+rotate:90
+shine fill
+bounds:2,2,17,13
