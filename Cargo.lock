@@ -155,8 +155,7 @@ dependencies = [
 [[package]]
 name = "rusty_spine"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5e4cbd4b95cd48d91f36f7384b1361a12c668275cf004cc20c3014042b73cf70"
+source = "git+https://github.com/d6e/rusty_spine?rev=62271d9e607736e0725fa8960f2c9f62c8bcdb6f#62271d9e607736e0725fa8960f2c9f62c8bcdb6f"
 dependencies = [
  "mint",
 ]
